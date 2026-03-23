@@ -1,0 +1,48 @@
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+input {
+  width: 70%;
+  padding: 8px;
+}
+
+button {
+  margin-left: 10px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 20px;
+}
+li span::before {
+  content: "•";
+  margin-right: 8px;
+}
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.delete-btn {
+  background: #ffffff;
+  font-size: 12px;
+  transition: 0.2s;
+}
+.delete-btn:hover {
+  background: rgb(255, 0, 0);
+}
